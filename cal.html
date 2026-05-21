@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Calculator</title>
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="cal.css">
+  <script src="cal.js"></script>
+</head>
+<body>
+    
+<div class="calculator">
+    <div class="top-bar">
+    <div class="dots">
+        <span class="red"></span>
+        <span class="yellow"></span>
+        <span class="gray"></span>
+    </div>
+        <div class="icon">
+            <i class="fa-solid fa-mobile-screen"></i>
+        </div>
+        
+        <div class="icon">
+            <i class="fa-solid fa-calculator"></i>
+        </div>
+
+</div>
+
+  <input type="text" class="display" id="display" disabled>
+  <div class="buttons">
+    <button onclick="clearValue()" class="delete">&#9003;</button>
+    <button onclick="clearDisplay()" class="clear">AC</button>
+    <button onclick="appendValue('%')" class="oper">%</button>
+    <button onclick="appendValue('/')" class="operator">/</button>
+   
+    <button onclick="appendValue('7')">7</button>
+    <button onclick="appendValue('8')">8</button>
+    <button onclick="appendValue('9')">9</button>
+    <button onclick="appendValue('*')" class="operator">x</button>
+
+    <button onclick="appendValue('4')">4</button>
+    <button onclick="appendValue('5')">5</button>
+    <button onclick="appendValue('6')">6</button>
+    <button onclick="appendValue('-')" class="operator">-</button>
+
+
+    <button onclick="appendValue('1')">1</button>
+    <button onclick="appendValue('2')">2</button>
+    <button onclick="appendValue('3')">3</button>
+    <button onclick="appendValue('+')" class="operator">+</button>
+
+    <button onclick="appendValue()"><sup>+</sup>/<sub>-</sub></button>
+    <button onclick="appendValue('0')">0</button>
+    <button onclick="appendValue('.')">.</button>
+    <button onclick="calculate()" class="equal">=</button>
+  </div>
+</div>
+</body>
+</html>
